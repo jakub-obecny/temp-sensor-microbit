@@ -14,7 +14,7 @@ let input2 = 0
 basic.showIcon(IconNames.Happy)
 radio.setGroup(117)
 led.setBrightness(255)
-serial.setBaudRate(BaudRate.BaudRate1200)
+serial.setBaudRate(BaudRate.BaudRate9600)
 serial.writeLine("Temp sensor 0.1.1")
 basic.pause(1000)
 basic.showIcon(IconNames.Heart)
