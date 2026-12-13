@@ -18,7 +18,7 @@ serial.setBaudRate(BaudRate.BaudRate9600)
 serial.writeLine("Temp sensor 0.1.1")
 basic.pause(1000)
 basic.showIcon(IconNames.Heart)
-music.play(music.stringPlayable("A - C5 - A - C5 A ", 240), music.PlaybackMode.InBackground)
+music.play(music.stringPlayable("A - C5 - A - C5 A ", 405), music.PlaybackMode.InBackground)
 pauseUntil(() => input.buttonIsPressed(Button.A) || input.buttonIsPressed(Button.B))
 basic.clearScreen()
 if (input.buttonIsPressed(Button.A)) {
